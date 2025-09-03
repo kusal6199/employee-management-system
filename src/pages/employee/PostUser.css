@@ -1,0 +1,33 @@
+.centered-form {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: calc(100vh - 56px); /* adjust for navbar height */
+  /* background: linear-gradient(135deg, #74ebd5 0%, #9face6 100%); */
+}
+
+.form-card {
+  width: 100%;
+  max-width: 420px;
+  padding: 20px;
+  border-radius: 12px;
+  background-color: #fff;
+  border: none;
+}
+
+.form-card h2 {
+  font-weight: bold;
+}
+
+.form-control {
+  border-radius: 8px;
+  padding: 12px;
+  font-size: 1rem;
+}
+
+button {
+  border-radius: 8px !important;
+  font-size: 1rem;
+  font-weight: 500;
+  padding: 10px;
+}
